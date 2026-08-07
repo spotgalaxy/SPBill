@@ -10,7 +10,7 @@ MoneyTrace 是一个纯控制台运行的个人记账应用，支持账单增删
 
 | 类别 | 技术 |
 | :--- | :--- |
-| 语言 | Java 17 |
+| 语言 | Java 25 |
 | 构建工具 | Maven |
 | 数据库 | MySQL 8.x（阶段三） |
 | 文件存储 | 自定义 CSV/JSON 格式（阶段一二） |
@@ -66,7 +66,7 @@ moneytrace/
 
 ### 环境要求
 
-- JDK 17+
+- JDK 25+
 - Maven 3.6+
 - MySQL 8.x（阶段三需要）
 
@@ -102,7 +102,3 @@ java -jar target/moneytrace-1.0.jar
 ## 📖 学习收获
 
 > 此章节在 M4 完成后补充，记录开发过程中的关键技术点、踩坑经验和设计决策。
-
-## 📄 License
-
-MIT
